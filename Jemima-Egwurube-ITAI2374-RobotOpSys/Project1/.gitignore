@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+marker_*.png
+results/*.mp4
+.DS_Store

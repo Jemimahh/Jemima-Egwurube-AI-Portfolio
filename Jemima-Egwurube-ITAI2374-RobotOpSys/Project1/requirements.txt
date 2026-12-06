@@ -1,0 +1,13 @@
+# Runs on a Raspberry Pi 5 (Raspberry Pi OS, Python 3.11+), one Pi per PiDog.
+# Python packages (pip install -r requirements.txt):
+numpy
+opencv-contrib-python   # contrib build is needed for cv2.aruco (--marker / --make-markers)
+
+# SunFounder stack. These are normally installed from SunFounder's own repos
+# (see README "How to run"), not from PyPI, so they are listed here as comments:
+#   robot-hat   https://github.com/sunfounder/robot-hat
+#   vilib       https://github.com/sunfounder/vilib   (camera + object detection)
+#   pidog       https://github.com/sunfounder/pidog
+
+# Optional, only for --confirm-dog (vilib object detection):
+#   tflite_runtime   (or ai-edge-litert)
