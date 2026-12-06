@@ -109,6 +109,28 @@ My work spans four domains I care about deeply: **natural language processing**,
 | **Cloud & Infra** | AWS (CCP certified), Azure (AZ-900), Google Colab, Gradio |
 | **Languages** | Python, C++, AVR Assembly |
 
+
+### Robot Operating Systems — ITAI 2374
+
+#### Cooperative PiDog Homing
+
+> Two SunFounder PiDog robots, each on a Raspberry Pi 5, search a room with no map and no GPS, find each other using sound, vision and onboard sensors, then sit down and howl when they meet.
+
+| Detail | Value |
+|---|---|
+| Architecture | One controller script per dog, coordinated over a UDP heartbeat; layered modes (`--approach`, `--nav`, `--identify`, `--meet`, `--marker`) |
+| Sensors | Pi camera, ultrasonic, sound direction sensor, IMU gyro |
+| Key techniques | Sound-then-camera approach, HSV color and ArUco marker detection, gyro dead reckoning with closed-loop turns, sector search coverage, shared range estimates |
+| Safety | Forward steps refused under 15 cm, dogs stand still if the peer heartbeat is lost, `--dry-run` mode, live camera debug feed |
+
+**Highlights:**
+- Sound for coarse direction, camera for precise direction, ultrasonic for safety, so no single weak sensor has to identify the peer
+- Peer identification by light-bar flash handshake or an ArUco marker ID, so a stray pink object is not mistaken for the other dog
+- Cooperative `--meet` mode where both dogs fuse range estimates and each covers half the gap
+- Built-in test tools (`--sound-test`, `--imu-test`) and a browser camera view for calibration
+- My contribution (group project): code debugging, the ArUco marker search, and project documentation
+
+📁 [`Jemima-Egwurube-ITAI2374-RobotOpSys/project1/`](./Jemima-Egwurube-ITAI2374-RobotOpSys/project1/)
 ---
 
 ## How to Run Projects
