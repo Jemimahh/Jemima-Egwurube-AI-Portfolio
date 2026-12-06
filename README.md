@@ -130,7 +130,7 @@ My work spans four domains I care about deeply: **natural language processing**,
 - Built-in test tools (`--sound-test`, `--imu-test`) and a browser camera view for calibration
 - My contribution (group project): code debugging, the ArUco marker search, and project documentation
 
-📁 [`Jemima-Egwurube-ITAI2374-RobotOpSys/project1/`](./Jemima-Egwurube-ITAI2374-RobotOpSys/project1/)
+📁 [`Jemima-Egwurube-ITAI2374-RobotOpSys/Project1/`](./Jemima-Egwurube-ITAI2374-RobotOpSys/)
 ---
 
 ## How to Run Projects
